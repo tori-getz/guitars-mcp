@@ -1,0 +1,15 @@
+{
+	"name" : "Fedora Rawhide",
+	"dockerFile": "../Dockerfile.fedora_rawhide",
+	//"image": "thijswithaar/fedora:rawhide",
+	"containerEnv": {
+    	"DEVCONTAINER_NAME": "fedora"
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cpptools-extension-pack"
+			]
+		}
+	}
+}
